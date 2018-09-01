@@ -4,13 +4,25 @@
 
 ページについて、見られた秒数が多い順に5つ返す
 
+### res
+
+[comic]
+
 ## GET /comics_list
 
 普通のマンガ一覧
 
+### res
+
+[comic]
+
 ## GET /comics/:id
 
 対応するidのマンガを返す
+
+### res
+
+comic
 
 ## POST /pages/:id
 
