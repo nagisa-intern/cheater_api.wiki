@@ -10,7 +10,9 @@
 
 ### res
 
-[page]
+type:[page]
+
+sample:https://api.myjson.com/bins/u93tg
 
 ## GET /comics_list
 
