@@ -51,16 +51,16 @@ sample:https://api.myjson.com/bins/r9xsk
 ### res
 
 type:[comic]
-sample:https://api.myjson.com/bins/uujf8
+sample:https://api.myjson.com/bins/rvdec
 ```json
 [
   {
-    "id": 253,
+    "id": 1,
     "title": "遊戯王",
     "summary": "言わずとしれたやつ",
     "authors": [
       {
-        "id": 223,
+        "id": 1,
         "name": "忘れた",
         "info": "プロフ"
       }
