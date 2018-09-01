@@ -75,7 +75,23 @@ sample:https://api.myjson.com/bins/uujf8
 
 ### res
 
-comic
+type:comic
+sample:https://api.myjson.com/bins/17y2qc
+
+```
+{
+  "id": 253,
+  "title": "遊戯王",
+  "summary": "言わずとしれたやつ",
+  "authors": [
+    {
+      "id": 223,
+      "name": "忘れた",
+      "info": "プロフ"
+    }
+  ]
+}
+```
 
 ## POST /pages/:id
 
