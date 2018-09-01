@@ -76,9 +76,33 @@ sample:https://api.myjson.com/bins/rvdec
 ### res
 
 type:comic
-sample:
+sample:https://api.myjson.com/bins/15kcb8
 ```json
-
+{
+  "id": 1,
+  "title": "遊戯王",
+  "summary": "言わずとしれたやつ",
+  "authors": [
+    {
+      "id": 1,
+      "name": "忘れた",
+      "info": "プロフ"
+    }
+  ],
+  "episodes": [
+    {
+      "id": 1,
+      "title": "はじまり",
+      "episode_number": 1,
+      "pages": [
+        {
+          "id": 1,
+          "page_number": 1
+        }
+      ]
+    }
+  ]
+}
 ```
 
 ## POST /pages/:id
