@@ -14,6 +14,32 @@ type:[page]
 
 sample:https://api.myjson.com/bins/u93tg
 
+```json
+[
+  {
+    "id": 121,
+    "page_number": 3,
+    "episode": {
+      "id": 142,
+      "episode_number": 3,
+      "title": "城之内死す"
+    },
+    "comic": {
+      "id": 253,
+      "title": "遊戯王",
+      "summary": "言わずとしれたやつ",
+      "authors": [
+        {
+          "id": 223,
+          "name": "忘れた",
+          "info": "プロフ"
+        }
+      ]
+    }
+  }
+]
+```
+
 ## GET /comics_list
 
 普通のマンガ一覧
