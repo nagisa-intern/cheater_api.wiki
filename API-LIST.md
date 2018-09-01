@@ -76,7 +76,7 @@ sample:https://api.myjson.com/bins/rvdec
 ### res
 
 type:comic
-sample:...
+sample:https://api.myjson.com/bins/gmx7o
 ```json
 {
   "id": 1,
@@ -106,7 +106,7 @@ sample:...
 ### res
 
 type: episode
-sample:
+sample:https://api.myjson.com/bins/xb25g
 ```json
 {
     "id": 1,
