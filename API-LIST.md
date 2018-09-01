@@ -6,7 +6,7 @@
 
 ### res
 
-[comic]
+[page]
 
 ## GET /comics_list
 
