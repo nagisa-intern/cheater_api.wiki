@@ -128,8 +128,8 @@ time(integer) millisecond単位の整数
 
 - id:int ページの固有ID
 - page_numeber:int 対応するエピソードの何ページ目なのか。ゼロからスタートすることに注意！
-- ?episode:episode 対応するエピソード
-- ?comic:comic 対応するマンガ
+- ?_episode:episode 対応するエピソード
+- ?_comic:comic 対応するマンガ
 
 ## episode
 
