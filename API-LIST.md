@@ -27,3 +27,36 @@ time(integer) millisecond単位の整数
 - 200 OK -> {}(空のJSON)
 
 # models
+
+?ってのが、あったりなかったりするキーです。
+コロンの右側のが型です
+
+## page
+
+- id:int ページの固有ID
+- page_numeber:int 対応するエピソードの何ページ目なのか
+- ?episode:episode 対応するエピソード
+- ?comic:comic 対応するマンガ
+
+## episode
+
+- id:int エピソードの固有id
+- episode_number:int 対応するマンガの何話目なのか(comic_dataテーブルのepisodeがnullなら-1)
+- title:string エピソードのタイトル
+- ?comic:comic 対応するマンガ
+- ?pages:[page] エピソードに存在するページの一覧
+
+## comic
+
+- id:int マンガの固有id
+- title:string マンガのタイトル
+- summary:string マンガの紹介文
+- ?episodes:[episode] 対応するエピソード
+- ?authors:[author] 対応する著者
+
+## author
+
+- id:int 作者の固有id
+- name:string 作者名
+- info:string 作者紹介文
+- ?comics:[comic] 対応するマンガ
