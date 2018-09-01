@@ -76,7 +76,7 @@ sample:https://api.myjson.com/bins/rvdec
 ### res
 
 type:comic
-sample:https://api.myjson.com/bins/15kcb8
+sample:...
 ```json
 {
   "id": 1,
@@ -93,17 +93,145 @@ sample:https://api.myjson.com/bins/15kcb8
     {
       "id": 1,
       "title": "はじまり",
-      "episode_number": 1,
-      "pages": [
-        {
-          "id": 1,
-          "page_number": 1
-        }
-      ]
+      "episode_number": 1
     }
   ]
 }
 ```
+
+## GET /episodes/:id
+
+対応するidのエピソードを返す
+
+### res
+
+type: episode
+sample:
+```json
+{
+    "id": 1,
+    "comic_id": 1,
+    "title": "第1話",
+    "episode": 1,
+    "page_number": 36,
+    "pages": [
+        {
+            "id": 1,
+            "page_number": 0,
+            "episode": 1,
+            "comic": 1,
+            "time": 2
+        },
+        {
+            "id": 2,
+            "page_number": 1,
+            "episode": 1,
+            "comic": 1,
+            "time": 5
+        },
+        {
+            "id": 3,
+            "page_number": 2,
+            "episode": 1,
+            "comic": 1,
+            "time": 0
+        },
+        {
+            "id": 4,
+            "page_number": 3,
+            "episode": 1,
+            "comic": 1,
+            "time": 0.8
+        },
+        {
+            "id": 5,
+            "page_number": 4,
+            "episode": 1,
+            "comic": 1,
+            "time": 0
+        },
+        {
+            "id": 6,
+            "page_number": 5,
+            "episode": 1,
+            "comic": 1,
+            "time": 0
+        },
+        {
+            "id": 7,
+            "page_number": 6,
+            "episode": 1,
+            "comic": 1,
+            "time": 0
+        },
+        {
+            "id": 8,
+            "page_number": 7,
+            "episode": 1,
+            "comic": 1,
+            "time": 3
+        },
+        {
+            "id": 9,
+            "page_number": 8,
+            "episode": 1,
+            "comic": 1,
+            "time": 0
+        },
+        {
+            "id": 10,
+            "page_number": 9,
+            "episode": 1,
+            "comic": 1,
+            "time": 0
+        },
+        {
+            "id": 11,
+            "page_number": 10,
+            "episode": 1,
+            "comic": 1,
+            "time": 0
+        },
+        {
+            "id": 12,
+            "page_number": 11,
+            "episode": 1,
+            "comic": 1,
+            "time": 0
+        },
+        {
+            "id": 13,
+            "page_number": 12,
+            "episode": 1,
+            "comic": 1,
+            "time": 0
+        },
+        {
+            "id": 14,
+            "page_number": 13,
+            "episode": 1,
+            "comic": 1,
+            "time": 0
+        },
+        {
+            "id": 15,
+            "page_number": 14,
+            "episode": 1,
+            "comic": 1,
+            "time": 0
+        },
+        {
+            "id": 19,
+            "page_number": 18,
+            "episode": 1,
+            "comic": 1,
+            "time": 0
+        }
+    ]
+}
+```
+
+
 
 ## POST /pages/:id
 
